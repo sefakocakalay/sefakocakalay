@@ -1,9 +1,8 @@
 <h1 align="center">Hello 👋, I'm Sefa</h1>
-<h3 align="center">I am an undergraduate student with a great passion for all things about data science and machine learning, and I intend on working towards a career in the same industry.</h3>
+<h3 align="center">Sefa "Minelauvart" Kocakalay is a digital artist who combines his technical knowledge in data science and artificial intelligence with artistic production. His work centers on concepts such as the human-nature relationship, consciousness, and imagination.
 
-- 🔭 I’m currently working on **NLP, GANs, Sentiment Analysis, Churn Analysis, Optimization Techniques**
+Throughout his professional career, he has collaborated on over 300 projects with leading institutions and brands in their respective fields, both nationally and internationally.</h3>
 
-- 🌱 I’m currently learning **Scikit-Learn, PowerBl, SQL, SPSS**
 
 - 📫 How to reach me **sefa.kocakalay@gmail.com**
 
